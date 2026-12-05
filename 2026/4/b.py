@@ -1,9 +1,5 @@
 source = "roygbv"
 
-# perms = {}
-# for i in range(1, 20):
-#     perms[i] = list(product(source, repeat=i))
-
 
 def can_produce(pattern, line):
     while line:
